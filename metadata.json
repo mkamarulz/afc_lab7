@@ -1,0 +1,6 @@
+{
+  "name": "PY Gate",
+  "description": "Teaching demo of entry and exit fare gates on the MRT Putrajaya Line with mock cards, Room storage, demo fares, and NFC reader mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">PY Gate</string>
+    <string name="app_subtitle">Putrajaya Line Fare Gate Teaching Demo</string>
+    <string name="demo_fare_label">Demo fare, not official</string>
+    <string name="teaching_assumption_entry">Teaching assumption: min RM 5.00 balance required to enter</string>
+
+    <!-- Navigation -->
+    <string name="nav_gate">Gate</string>
+    <string name="nav_cards">Cards</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_stations">Stations</string>
+
+    <!-- Gate Screen -->
+    <string name="gate_settings">Gate settings</string>
+    <string name="gate_mode_entry">Entry</string>
+    <string name="gate_mode_exit">Exit</string>
+    <string name="gate_status_open">OPEN</string>
+    <string name="gate_status_closed">CLOSED</string>
+    <string name="gate_status_ready">READY TO TAP</string>
+    <string name="gate_select_station">Select station</string>
+    <string name="gate_search_station_hint">Search code or station name</string>
+    <string name="gate_tap_card_hint">Select a mock card below or tap a registered NTAG / MIFARE test tag.</string>
+    <string name="gate_tap_unknown">Tap unknown card</string>
+    <string name="gate_dismiss_result">Ready for next tap</string>
+    <string name="gate_nfc_ready">NFC reader active — tap a registered NTAG or MIFARE test tag</string>
+    <string name="gate_nfc_off">NFC is turned off. Enable NFC in settings to tap physical test tags.</string>
+    <string name="gate_nfc_missing">NFC is unavailable on this device. Use the on-screen mock cards below.</string>
+    <string name="gate_open_nfc_settings">Open NFC settings</string>
+    <string name="gate_cooldown_note">Ignored duplicate read of the same card (wait %1$s s).</string>
+    <string name="gate_fare_caption">Fare (%1$s)</string>
+    <string name="gate_balance_caption">Balance</string>
+    <string name="gate_station_caption">Station</string>
+    <string name="gate_reason_caption">Reason</string>
+    <string name="gate_origin_caption">From</string>
+    <string name="gate_stops_caption">%1$d stop(s)</string>
+    <string name="gate_demo_rule_entry">Requires at least RM 5.00 balance (teaching assumption)</string>
+    <string name="gate_demo_rule_exit">RM 1.20 + RM 0.15/station, cap RM 6.00 (demo fare, not official)</string>
+
+    <!-- Cards Screen -->
+    <string name="cards_title">Mock Cards</string>
+    <string name="cards_subtitle">Stored locally in Room • No real payments</string>
+    <string name="cards_register_button">Register card</string>
+    <string name="cards_empty_title">No mock cards yet</string>
+    <string name="cards_empty_body">Register a mock transit card to simulate entry and exit taps at any Putrajaya Line station.</string>
+    <string name="cards_top_up">Top up</string>
+    <string name="cards_link_nfc">Link NFC tag</string>
+    <string name="cards_unlink_nfc">Clear tag</string>
+    <string name="cards_delete">Delete card</string>
+    <string name="cards_state_outside">Outside</string>
+    <string name="cards_state_inside">Inside</string>
+    <string name="cards_waiting_for_nfc">Hold a blank NTAG or MIFARE test tag near your device to capture its UID…</string>
+    <string name="cards_cancel">Cancel</string>
+    <string name="cards_save">Save card</string>
+    <string name="cards_apply_top_up">Add funds</string>
+    <string name="cards_field_number">Card number</string>
+    <string name="cards_field_label">Card label (optional)</string>
+    <string name="cards_field_balance">Starting balance (RM)</string>
+    <string name="cards_field_nfc_uid">Test NFC tag UID (optional)</string>
+    <string name="cards_error_duplicate">That card number is already registered.</string>
+    <string name="cards_error_empty_number">Enter a card number.</string>
+    <string name="cards_error_invalid_amount">Enter a valid RM amount.</string>
+    <string name="cards_error_nfc_uid_taken">That NFC tag UID is already linked to another card.</string>
+
+    <!-- Logs Screen -->
+    <string name="logs_title">Journey Log</string>
+    <string name="logs_all_stations">All stations</string>
+    <string name="logs_filter_all">All</string>
+    <string name="logs_filter_open">Open</string>
+    <string name="logs_filter_closed">Closed</string>
+    <string name="logs_empty_title">No gate events logged</string>
+    <string name="logs_empty_body">Tap a mock card at the Gate tab to record entries, exits, and rejected attempts.</string>
+    <string name="logs_clear_button">Clear log</string>
+    <string name="logs_metric_total">Events</string>
+    <string name="logs_metric_open">Opened</string>
+    <string name="logs_metric_closed">Closed</string>
+
+    <!-- Stations Screen -->
+    <string name="stations_title">Putrajaya Line Stations</string>
+    <string name="stations_banner_note">36 operating stations • Intentional code gaps: PY02, PY25, PY26, PY30, PY35</string>
+    <string name="stations_search_hint">Search station code or name</string>
+    <string name="stations_empty_title">No matching stations</string>
+    <string name="stations_empty_body">Try searching by code (e.g. PY23) or station name (e.g. Sentral).</string>
+    <string name="stations_set_gate">Set as active gate station</string>
+    <string name="stations_entries_label">Entries</string>
+    <string name="stations_exits_label">Exits</string>
+    <string name="stations_no_official_logo">Independent teaching demo • Mock data only • No official transit logos</string>
+</resources>
